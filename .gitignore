@@ -1,0 +1,14 @@
+# Compiled Java class files
+*.class
+
+# Runtime generated data files
+trains.txt
+tickets.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
